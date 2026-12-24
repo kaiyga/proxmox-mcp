@@ -6,8 +6,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 //go:embed *.json

@@ -3,7 +3,7 @@ package catalog
 import (
 	"testing"
 
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 var routes = map[string][]apidoc.Route{"pve": {

@@ -7,7 +7,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 // detailedUpTo: with this few matches the parameters of each route are listed.

@@ -8,8 +8,8 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/service/api"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/service/api"
 )
 
 // Server wires MCP tools to services.

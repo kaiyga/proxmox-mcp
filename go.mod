@@ -1,4 +1,4 @@
-module proxmox-mcp
+module github.com/kaiyga/proxmox-mcp
 
 go 1.27.4
 

@@ -4,9 +4,9 @@ package api
 import (
 	"context"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/repo"
-	"proxmox-mcp/internal/service/catalog"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/repo"
+	"github.com/kaiyga/proxmox-mcp/internal/service/catalog"
 )
 
 // MaxOutput caps the size of a result returned to the agent.

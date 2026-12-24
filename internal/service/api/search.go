@@ -1,9 +1,9 @@
 package api
 
 import (
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/service/catalog"
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/service/catalog"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 // SearchLimit is the maximum number of routes returned by one search.

@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
 )
 
 // Config is the runtime configuration. Tokens never leave this package except

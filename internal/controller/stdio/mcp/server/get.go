@@ -6,7 +6,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
 )
 
 type getInput struct {

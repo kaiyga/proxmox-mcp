@@ -126,7 +126,7 @@ agent's context. Therefore:
 
 ## 6. Repository layout
 
-Standard Go project layout, strict layering. Module path is `proxmox-mcp` for now (renamed when the GitHub repo exists). License: MIT.
+Standard Go project layout, strict layering. Module path: `github.com/kaiyga/proxmox-mcp`. License: MIT.
 
 ```
 cmd/
@@ -204,12 +204,10 @@ Per-product `<PREFIX>_TLS_SERVER_NAME` overrides the hostname used for TLS verif
 
 ## 12. Open questions summary
 
-1. Final module path / GitHub org.
-2. ~~Filter engine~~ **Decided: `gojq`** (library by design, small dependency tree, jq syntax that LLMs know well).
-   `yq` was rejected: heavy dependencies, file/env operators to disable, syntax only close to jq.
-   Remaining: verify how to disable `env`/`input`/`$ENV` in gojq (custom environ loader, no input iterator)
-   and enforce the timeout via `context`.
-3. Granularity of write permissions.
-4. Multiple instances of one product (named targets).
-5. TLS fingerprint pinning for self-signed upstreams.
-6. Release signing.
+1. Granularity of write permissions (single `--allow-write` today).
+2. Multiple instances of one product (named targets).
+3. Certificate fingerprint pinning (today: pin the certificate itself via `--ca-file`, plus `<PRODUCT>_TLS_SERVER_NAME`).
+4. Release signing and SBOM.
+5. Accept `%2F`-encoded path segments (volume ids), validated after decoding.
+
+Decided: filter engine `gojq` (sandbox verified by tests); PMG out of scope; stdio only for now.

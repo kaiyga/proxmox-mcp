@@ -4,9 +4,9 @@ package httpapi
 import (
 	"net/http"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/repo"
-	"proxmox-mcp/pkg/proxmox"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/repo"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox"
 )
 
 type repoImpl struct {

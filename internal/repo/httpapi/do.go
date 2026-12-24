@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"net/url"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/pkg/proxmox"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox"
 )
 
 func (r *repoImpl) Do(ctx context.Context, product, token, method, path string, params url.Values) (json.RawMessage, error) {

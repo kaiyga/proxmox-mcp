@@ -3,7 +3,7 @@ package api
 import (
 	"strings"
 
-	"proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
 )
 
 // validatePath accepts only plain absolute API paths such as "/nodes/pve1/status".

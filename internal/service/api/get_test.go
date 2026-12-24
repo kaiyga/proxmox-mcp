@@ -6,9 +6,9 @@ import (
 	"net/url"
 	"testing"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/service/catalog"
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/service/catalog"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 func testCatalog(t *testing.T) *catalog.Catalog {

@@ -14,7 +14,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 func main() {

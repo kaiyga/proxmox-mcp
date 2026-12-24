@@ -9,12 +9,12 @@ import (
 	"os/signal"
 	"syscall"
 
-	"proxmox-mcp/internal/catalogdata"
-	"proxmox-mcp/internal/config"
-	"proxmox-mcp/internal/controller/stdio/mcp/server"
-	"proxmox-mcp/internal/repo/httpapi"
-	"proxmox-mcp/internal/service/api"
-	"proxmox-mcp/internal/service/catalog"
+	"github.com/kaiyga/proxmox-mcp/internal/catalogdata"
+	"github.com/kaiyga/proxmox-mcp/internal/config"
+	"github.com/kaiyga/proxmox-mcp/internal/controller/stdio/mcp/server"
+	"github.com/kaiyga/proxmox-mcp/internal/repo/httpapi"
+	"github.com/kaiyga/proxmox-mcp/internal/service/api"
+	"github.com/kaiyga/proxmox-mcp/internal/service/catalog"
 )
 
 var version = "dev"

@@ -11,7 +11,7 @@ import (
 
 	"github.com/itchyny/gojq"
 
-	"proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
 )
 
 const timeout = 5 * time.Second

@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"net/url"
 
-	"proxmox-mcp/internal/models"
-	"proxmox-mcp/internal/service/filter"
+	"github.com/kaiyga/proxmox-mcp/internal/models"
+	"github.com/kaiyga/proxmox-mcp/internal/service/filter"
 )
 
 // Get performs a read-only call.

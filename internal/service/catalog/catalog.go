@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"proxmox-mcp/pkg/proxmox/apidoc"
+	"github.com/kaiyga/proxmox-mcp/pkg/proxmox/apidoc"
 )
 
 type entry struct {
