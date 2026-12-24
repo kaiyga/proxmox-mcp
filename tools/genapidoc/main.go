@@ -7,7 +7,7 @@
 package main
 
 import (
-	"bufio"
+	"bytes"
 	"encoding/json"
 	"flag"
 	"fmt"
@@ -33,36 +33,31 @@ func main() {
 }
 
 func run(product, in, out string) error {
-	f, err := os.Open(in)
+	src, err := os.ReadFile(in)
 	if err != nil {
 		return err
 	}
-	defer f.Close()
-	routes, err := apidoc.Parse(f)
+	routes, err := apidoc.Parse(bytes.NewReader(src))
 	if err != nil {
 		return err
 	}
 
-	o, err := os.Create(filepath.Join(out, product+".json"))
-	if err != nil {
-		return err
-	}
-	defer o.Close()
-	w := bufio.NewWriter(o)
+	var buf bytes.Buffer
 	// One route per line keeps diffs between Proxmox releases readable.
-	w.WriteString("[\n")
+	buf.WriteString("[\n")
 	for i, r := range routes {
 		b, err := json.Marshal(r)
 		if err != nil {
 			return err
 		}
-		w.Write(b)
+		buf.Write(b)
 		if i < len(routes)-1 {
-			w.WriteByte(',')
+			buf.WriteByte(',')
 		}
-		w.WriteByte('\n')
+		buf.WriteByte('\n')
 	}
-	w.WriteString("]\n")
+	buf.WriteString("]\n")
+
 	fmt.Fprintf(os.Stderr, "%s: %d routes\n", product, len(routes))
-	return w.Flush()
+	return os.WriteFile(filepath.Join(out, product+".json"), buf.Bytes(), 0o644)
 }
