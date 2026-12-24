@@ -1,0 +1,30 @@
+# Build output
+/bin/
+/dist/
+
+# Go test and tooling artifacts
+*.test
+*.out
+coverage.*
+go.work
+go.work.sum
+
+# Downloaded API schema sources (the generated catalogs in internal/catalogdata ARE committed)
+apidoc*.js
+
+# Secrets and certificates must never be committed (this project handles API tokens and pinned CAs)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Local agent settings (CLAUDE.md itself is committed)
+.claude/settings.local.json
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
